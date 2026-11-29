@@ -14,10 +14,10 @@
         "slug": "dublin-ies-office",
         "name": "DUBLIN_IES_OFFICE",
         "provider": "ecowitt",
-        "n_points_5min": 574,
+        "n_points_5min": 575,
         "n_points_hourly": 49,
-        "first_time": "2026-11-27T05:45:00Z",
-        "last_time": "2026-11-29T05:30:00Z"
+        "first_time": "2026-11-27T07:55:00Z",
+        "last_time": "2026-11-29T07:45:00Z"
       }
     },
     {
@@ -33,17 +33,17 @@
         "slug": "ricc-roof",
         "name": "RICC roof",
         "provider": "ecowitt",
-        "n_points_5min": 554,
-        "n_points_hourly": 47,
-        "first_time": "2026-11-27T07:25:00Z",
-        "last_time": "2026-11-29T05:30:00Z"
+        "n_points_5min": 574,
+        "n_points_hourly": 49,
+        "first_time": "2026-11-27T07:55:00Z",
+        "last_time": "2026-11-29T07:40:00Z"
       }
     }
   ],
   "properties": {
     "city": "dublin",
-    "window_start": "2026-11-27T05:40:56Z",
-    "window_end": "2026-11-29T05:40:56Z",
-    "fetched_at": "2026-11-29T05:41:03Z"
+    "window_start": "2026-11-27T07:51:48Z",
+    "window_end": "2026-11-29T07:51:48Z",
+    "fetched_at": "2026-11-29T07:51:54Z"
   }
 }
