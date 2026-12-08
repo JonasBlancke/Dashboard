@@ -14,10 +14,10 @@
         "slug": "dublin-ies-office",
         "name": "DUBLIN_IES_OFFICE",
         "provider": "ecowitt",
-        "n_points_5min": 575,
+        "n_points_5min": 574,
         "n_points_hourly": 49,
-        "first_time": "2026-12-05T15:50:00Z",
-        "last_time": "2026-12-07T15:40:00Z"
+        "first_time": "2026-12-06T06:55:00Z",
+        "last_time": "2026-12-08T06:40:00Z"
       }
     },
     {
@@ -35,15 +35,15 @@
         "provider": "ecowitt",
         "n_points_5min": 574,
         "n_points_hourly": 49,
-        "first_time": "2026-12-05T15:50:00Z",
-        "last_time": "2026-12-07T15:35:00Z"
+        "first_time": "2026-12-06T06:55:00Z",
+        "last_time": "2026-12-08T06:40:00Z"
       }
     }
   ],
   "properties": {
     "city": "dublin",
-    "window_start": "2026-12-05T15:47:11Z",
-    "window_end": "2026-12-07T15:47:11Z",
-    "fetched_at": "2026-12-07T15:47:16Z"
+    "window_start": "2026-12-06T06:51:07Z",
+    "window_end": "2026-12-08T06:51:07Z",
+    "fetched_at": "2026-12-08T06:51:12Z"
   }
 }
