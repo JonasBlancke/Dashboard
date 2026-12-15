@@ -15,9 +15,9 @@
         "name": "MOCCA Honda",
         "provider": "vlinder",
         "n_points_5min": 576,
-        "n_points_hourly": 49,
-        "first_time": "2026-12-12T21:50:00+00:00",
-        "last_time": "2026-12-14T21:45:00+00:00"
+        "n_points_hourly": 48,
+        "first_time": "2026-12-13T05:00:00+00:00",
+        "last_time": "2026-12-15T04:55:00+00:00"
       }
     },
     {
@@ -34,9 +34,9 @@
         "name": "MOCCA Plantentuin",
         "provider": "vlinder",
         "n_points_5min": 576,
-        "n_points_hourly": 49,
-        "first_time": "2026-12-12T21:50:00+00:00",
-        "last_time": "2026-12-14T21:45:00+00:00"
+        "n_points_hourly": 48,
+        "first_time": "2026-12-13T05:00:00+00:00",
+        "last_time": "2026-12-15T04:55:00+00:00"
       }
     },
     {
@@ -53,9 +53,9 @@
         "name": "MOCCA Provinciehuis",
         "provider": "vlinder",
         "n_points_5min": 576,
-        "n_points_hourly": 49,
-        "first_time": "2026-12-12T21:50:00+00:00",
-        "last_time": "2026-12-14T21:45:00+00:00"
+        "n_points_hourly": 48,
+        "first_time": "2026-12-13T05:00:00+00:00",
+        "last_time": "2026-12-15T04:55:00+00:00"
       }
     },
     {
@@ -72,9 +72,9 @@
         "name": "MOCCA Tweekerken",
         "provider": "vlinder",
         "n_points_5min": 576,
-        "n_points_hourly": 49,
-        "first_time": "2026-12-12T21:50:00+00:00",
-        "last_time": "2026-12-14T21:45:00+00:00"
+        "n_points_hourly": 48,
+        "first_time": "2026-12-13T05:00:00+00:00",
+        "last_time": "2026-12-15T04:55:00+00:00"
       }
     },
     {
@@ -90,10 +90,10 @@
         "slug": "vlinder02",
         "name": "Sterre",
         "provider": "vlinder",
-        "n_points_5min": 499,
-        "n_points_hourly": 44,
-        "first_time": "2026-12-12T21:50:00+00:00",
-        "last_time": "2026-12-14T21:45:00+00:00"
+        "n_points_5min": 498,
+        "n_points_hourly": 43,
+        "first_time": "2026-12-13T05:00:00+00:00",
+        "last_time": "2026-12-15T04:50:00+00:00"
       }
     },
     {
@@ -110,16 +110,16 @@
         "name": "MOCCA Wondelgem",
         "provider": "vlinder",
         "n_points_5min": 576,
-        "n_points_hourly": 49,
-        "first_time": "2026-12-12T21:50:00+00:00",
-        "last_time": "2026-12-14T21:45:00+00:00"
+        "n_points_hourly": 48,
+        "first_time": "2026-12-13T05:00:00+00:00",
+        "last_time": "2026-12-15T04:55:00+00:00"
       }
     }
   ],
   "properties": {
     "city": "ghent",
-    "window_start": "2026-12-12T21:46:44Z",
-    "window_end": "2026-12-14T21:46:44Z",
-    "fetched_at": "2026-12-14T21:47:06Z"
+    "window_start": "2026-12-13T04:57:58Z",
+    "window_end": "2026-12-15T04:57:58Z",
+    "fetched_at": "2026-12-15T04:58:20Z"
   }
 }
