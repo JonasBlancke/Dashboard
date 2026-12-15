@@ -2,7 +2,7 @@
   "file": "hindcast.bin",
   "width": 321,
   "height": 252,
-  "n_hours": 13,
+  "n_hours": 20,
   "index": "hour",
   "dtype": "float32",
   "bounds_wgs84": [
@@ -12,7 +12,7 @@
     53.414274
   ],
   "window_hours": 48,
-  "generated_utc": "2026-12-14T22:11:44Z",
+  "generated_utc": "2026-12-15T05:25:58Z",
   "hours": [
     {
       "utc": "2026-12-14T10:00:00Z",
@@ -91,6 +91,48 @@
       "local": "2026-12-14 22:00",
       "hour_local": 22,
       "source_issue": "2026-12-14T09:09:19Z"
+    },
+    {
+      "utc": "2026-12-14T23:00:00Z",
+      "local": "2026-12-14 23:00",
+      "hour_local": 23,
+      "source_issue": "2026-12-14T22:10:25Z"
+    },
+    {
+      "utc": "2026-12-15T00:00:00Z",
+      "local": "2026-12-15 00:00",
+      "hour_local": 0,
+      "source_issue": "2026-12-14T22:10:25Z"
+    },
+    {
+      "utc": "2026-12-15T01:00:00Z",
+      "local": "2026-12-15 01:00",
+      "hour_local": 1,
+      "source_issue": "2026-12-14T22:10:25Z"
+    },
+    {
+      "utc": "2026-12-15T02:00:00Z",
+      "local": "2026-12-15 02:00",
+      "hour_local": 2,
+      "source_issue": "2026-12-14T22:10:25Z"
+    },
+    {
+      "utc": "2026-12-15T03:00:00Z",
+      "local": "2026-12-15 03:00",
+      "hour_local": 3,
+      "source_issue": "2026-12-14T22:10:25Z"
+    },
+    {
+      "utc": "2026-12-15T04:00:00Z",
+      "local": "2026-12-15 04:00",
+      "hour_local": 4,
+      "source_issue": "2026-12-14T22:10:25Z"
+    },
+    {
+      "utc": "2026-12-15T05:00:00Z",
+      "local": "2026-12-15 05:00",
+      "hour_local": 5,
+      "source_issue": "2026-12-14T22:10:25Z"
     }
   ]
 }
