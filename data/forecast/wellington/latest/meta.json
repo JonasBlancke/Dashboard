@@ -3,15 +3,15 @@
   "display_name": "Wellington",
   "simulation_name": "V29_forecast_lrc_pixel",
   "forecast_model": "ecmwf_ifs",
-  "forecast_issue_time_utc": "2026-12-16T01:52:38Z",
-  "fetch_time_utc": "2026-12-16T01:52:38Z",
-  "run_time_utc": "2026-12-16T01:56:22Z",
-  "source_nc": "ta_abs_2026-12-16_to_2026-12-30_issued20261216T015238Z.nc",
-  "source_nc_sha256": "1c07b6c76b9d8afc429eedb41216036d093eff65f1fc5973d618826fb9e631ce",
+  "forecast_issue_time_utc": "2026-12-16T05:40:38Z",
+  "fetch_time_utc": "2026-12-16T05:40:38Z",
+  "run_time_utc": "2026-12-16T05:44:46Z",
+  "source_nc": "ta_abs_2026-12-16_to_2026-12-30_issued20261216T054038Z.nc",
+  "source_nc_sha256": "b495f16ea71779af2fffc3d91ecfe748241aebd93b15ffb5de5b46c147190f82",
   "time_start_utc": "2026-12-16T00:00:00Z",
   "time_end_utc": "2026-12-30T12:00:00Z",
   "n_hours": 349,
-  "frame_start_index": 2,
+  "frame_start_index": 6,
   "n_frames": 72,
   "timezone": "Pacific/Auckland",
   "grid_crs": "EPSG:32760",
@@ -49,22 +49,6 @@
       "min_span_c": 2.0,
       "rescale": "per_frame: coldest pixel -> 0, warmest -> 1",
       "per_frame_domain_c": [
-        [
-          18.5,
-          23.34
-        ],
-        [
-          17.81,
-          22.68
-        ],
-        [
-          17.35,
-          22.16
-        ],
-        [
-          16.99,
-          21.77
-        ],
         [
           16.08,
           21.0
@@ -336,6 +320,22 @@
         [
           18.76,
           23.6
+        ],
+        [
+          18.62,
+          23.47
+        ],
+        [
+          17.98,
+          22.86
+        ],
+        [
+          17.36,
+          22.2
+        ],
+        [
+          17.16,
+          21.96
         ]
       ]
     }
@@ -355,30 +355,6 @@
     ]
   },
   "frames": [
-    {
-      "utc": "2026-12-16T02:00:00Z",
-      "local": "2026-12-16 15:00",
-      "hour_local": 15,
-      "day": 1
-    },
-    {
-      "utc": "2026-12-16T03:00:00Z",
-      "local": "2026-12-16 16:00",
-      "hour_local": 16,
-      "day": 1
-    },
-    {
-      "utc": "2026-12-16T04:00:00Z",
-      "local": "2026-12-16 17:00",
-      "hour_local": 17,
-      "day": 1
-    },
-    {
-      "utc": "2026-12-16T05:00:00Z",
-      "local": "2026-12-16 18:00",
-      "hour_local": 18,
-      "day": 1
-    },
     {
       "utc": "2026-12-16T06:00:00Z",
       "local": "2026-12-16 19:00",
@@ -785,6 +761,30 @@
       "utc": "2026-12-19T01:00:00Z",
       "local": "2026-12-19 14:00",
       "hour_local": 14,
+      "day": 4
+    },
+    {
+      "utc": "2026-12-19T02:00:00Z",
+      "local": "2026-12-19 15:00",
+      "hour_local": 15,
+      "day": 4
+    },
+    {
+      "utc": "2026-12-19T03:00:00Z",
+      "local": "2026-12-19 16:00",
+      "hour_local": 16,
+      "day": 4
+    },
+    {
+      "utc": "2026-12-19T04:00:00Z",
+      "local": "2026-12-19 17:00",
+      "hour_local": 17,
+      "day": 4
+    },
+    {
+      "utc": "2026-12-19T05:00:00Z",
+      "local": "2026-12-19 18:00",
+      "hour_local": 18,
       "day": 4
     }
   ],

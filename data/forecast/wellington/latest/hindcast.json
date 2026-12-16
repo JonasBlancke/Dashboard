@@ -2,7 +2,7 @@
   "file": "hindcast.bin",
   "width": 465,
   "height": 489,
-  "n_hours": 42,
+  "n_hours": 44,
   "index": "hour",
   "dtype": "float32",
   "bounds_wgs84": [
@@ -12,7 +12,7 @@
     -41.140032
   ],
   "window_hours": 48,
-  "generated_utc": "2026-12-16T03:03:04Z",
+  "generated_utc": "2026-12-16T05:44:47Z",
   "hours": [
     {
       "utc": "2026-12-14T10:00:00Z",
@@ -264,6 +264,18 @@
       "utc": "2026-12-16T03:00:00Z",
       "local": "2026-12-16 16:00",
       "hour_local": 16,
+      "source_issue": "2026-12-16T01:52:38Z"
+    },
+    {
+      "utc": "2026-12-16T04:00:00Z",
+      "local": "2026-12-16 17:00",
+      "hour_local": 17,
+      "source_issue": "2026-12-16T01:52:38Z"
+    },
+    {
+      "utc": "2026-12-16T05:00:00Z",
+      "local": "2026-12-16 18:00",
+      "hour_local": 18,
       "source_issue": "2026-12-16T01:52:38Z"
     }
   ]
