@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T00:59:57Z",
+  "generated_utc": "2026-12-16T01:24:29Z",
   "cities": [
     {
       "id": "dublin",
@@ -33,13 +33,13 @@
       "id": "patras",
       "display_name": "Patras",
       "path": "patras/latest",
-      "issue_time_utc": "2026-12-15T05:06:55Z",
-      "run_time_utc": "2026-12-15T05:11:28Z",
+      "issue_time_utc": "2026-12-16T01:16:37Z",
+      "run_time_utc": "2026-12-16T01:23:58Z",
       "n_hours": 349,
       "n_frames": 72,
       "timezone": "Europe/Athens",
       "has_local_observations": true,
-      "hindcast_hours": 21,
+      "hindcast_hours": 41,
       "has_hindcast_frames": true,
       "n_stations": 0
     },
