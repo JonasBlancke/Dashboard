@@ -16,8 +16,8 @@
         "provider": "ecowitt",
         "n_points_5min": 575,
         "n_points_hourly": 49,
-        "first_time": "2026-12-16T15:40:00Z",
-        "last_time": "2026-12-18T15:30:00Z"
+        "first_time": "2026-12-16T21:15:00Z",
+        "last_time": "2026-12-18T21:05:00Z"
       }
     },
     {
@@ -33,17 +33,17 @@
         "slug": "ricc-roof",
         "name": "RICC roof",
         "provider": "ecowitt",
-        "n_points_5min": 574,
-        "n_points_hourly": 49,
-        "first_time": "2026-12-16T15:40:00Z",
-        "last_time": "2026-12-18T15:25:00Z"
+        "n_points_5min": 530,
+        "n_points_hourly": 46,
+        "first_time": "2026-12-16T21:15:00Z",
+        "last_time": "2026-12-18T21:00:00Z"
       }
     }
   ],
   "properties": {
     "city": "dublin",
-    "window_start": "2026-12-16T15:38:00Z",
-    "window_end": "2026-12-18T15:38:00Z",
-    "fetched_at": "2026-12-18T15:38:05Z"
+    "window_start": "2026-12-16T21:12:36Z",
+    "window_end": "2026-12-18T21:12:36Z",
+    "fetched_at": "2026-12-18T21:12:42Z"
   }
 }
