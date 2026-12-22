@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T06:20:07Z",
+  "generated_utc": "2026-12-22T12:17:12Z",
   "cities": [
     {
       "id": "dublin",
@@ -19,9 +19,9 @@
       "id": "ghent",
       "display_name": "Ghent",
       "path": "ghent/latest",
-      "issue_time_utc": "2026-12-22T05:08:55Z",
-      "run_time_utc": "2026-12-22T05:10:59Z",
-      "n_hours": 349,
+      "issue_time_utc": "2026-12-22T12:14:25Z",
+      "run_time_utc": "2026-12-22T12:16:43Z",
+      "n_hours": 361,
       "n_frames": 72,
       "timezone": "Europe/Brussels",
       "has_local_observations": true,
