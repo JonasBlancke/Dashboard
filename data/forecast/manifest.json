@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T12:51:14Z",
+  "generated_utc": "2026-12-24T13:13:47Z",
   "cities": [
     {
       "id": "dublin",
@@ -47,9 +47,9 @@
       "id": "wellington",
       "display_name": "Wellington",
       "path": "wellington/latest",
-      "issue_time_utc": "2026-12-24T05:46:43Z",
-      "run_time_utc": "2026-12-24T05:50:50Z",
-      "n_hours": 349,
+      "issue_time_utc": "2026-12-24T13:08:23Z",
+      "run_time_utc": "2026-12-24T13:13:22Z",
+      "n_hours": 361,
       "n_frames": 72,
       "timezone": "Pacific/Auckland",
       "has_local_observations": true,
