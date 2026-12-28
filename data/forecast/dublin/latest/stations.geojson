@@ -16,8 +16,8 @@
         "provider": "ecowitt",
         "n_points_5min": 575,
         "n_points_hourly": 49,
-        "first_time": "2026-12-26T14:50:00Z",
-        "last_time": "2026-12-28T14:40:00Z"
+        "first_time": "2026-12-26T17:25:00Z",
+        "last_time": "2026-12-28T17:15:00Z"
       }
     },
     {
@@ -35,15 +35,15 @@
         "provider": "ecowitt",
         "n_points_5min": 574,
         "n_points_hourly": 49,
-        "first_time": "2026-12-26T14:50:00Z",
-        "last_time": "2026-12-28T14:35:00Z"
+        "first_time": "2026-12-26T17:25:00Z",
+        "last_time": "2026-12-28T17:10:00Z"
       }
     }
   ],
   "properties": {
     "city": "dublin",
-    "window_start": "2026-12-26T14:46:44Z",
-    "window_end": "2026-12-28T14:46:44Z",
-    "fetched_at": "2026-12-28T14:46:53Z"
+    "window_start": "2026-12-26T17:23:10Z",
+    "window_end": "2026-12-28T17:23:10Z",
+    "fetched_at": "2026-12-28T17:23:15Z"
   }
 }
