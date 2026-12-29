@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-29T05:21:06Z",
+  "generated_utc": "2026-12-29T05:39:01Z",
   "cities": [
     {
       "id": "dublin",
       "display_name": "Dublin",
       "path": "dublin/latest",
-      "issue_time_utc": "2026-12-28T14:44:09Z",
-      "run_time_utc": "2026-12-28T14:46:39Z",
-      "n_hours": 361,
+      "issue_time_utc": "2026-12-29T05:36:14Z",
+      "run_time_utc": "2026-12-29T05:38:42Z",
+      "n_hours": 349,
       "n_frames": 72,
       "timezone": "Europe/Dublin",
       "has_local_observations": true,
