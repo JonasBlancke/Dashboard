@@ -16,8 +16,8 @@
         "provider": "vlinder",
         "n_points_5min": 576,
         "n_points_hourly": 49,
-        "first_time": "2026-12-30T23:55:00+00:00",
-        "last_time": "2027-01-01T23:50:00+00:00"
+        "first_time": "2026-12-31T06:15:00+00:00",
+        "last_time": "2027-01-02T06:10:00+00:00"
       }
     },
     {
@@ -35,8 +35,8 @@
         "provider": "vlinder",
         "n_points_5min": 576,
         "n_points_hourly": 49,
-        "first_time": "2026-12-30T23:55:00+00:00",
-        "last_time": "2027-01-01T23:50:00+00:00"
+        "first_time": "2026-12-31T06:15:00+00:00",
+        "last_time": "2027-01-02T06:10:00+00:00"
       }
     },
     {
@@ -54,8 +54,8 @@
         "provider": "vlinder",
         "n_points_5min": 576,
         "n_points_hourly": 49,
-        "first_time": "2026-12-30T23:55:00+00:00",
-        "last_time": "2027-01-01T23:50:00+00:00"
+        "first_time": "2026-12-31T06:15:00+00:00",
+        "last_time": "2027-01-02T06:10:00+00:00"
       }
     },
     {
@@ -73,8 +73,8 @@
         "provider": "vlinder",
         "n_points_5min": 576,
         "n_points_hourly": 49,
-        "first_time": "2026-12-30T23:55:00+00:00",
-        "last_time": "2027-01-01T23:50:00+00:00"
+        "first_time": "2026-12-31T06:15:00+00:00",
+        "last_time": "2027-01-02T06:10:00+00:00"
       }
     },
     {
@@ -90,10 +90,10 @@
         "slug": "vlinder02",
         "name": "Sterre",
         "provider": "vlinder",
-        "n_points_5min": 570,
+        "n_points_5min": 569,
         "n_points_hourly": 49,
-        "first_time": "2026-12-30T23:55:00+00:00",
-        "last_time": "2027-01-01T23:50:00+00:00"
+        "first_time": "2026-12-31T06:15:00+00:00",
+        "last_time": "2027-01-02T06:10:00+00:00"
       }
     },
     {
@@ -111,15 +111,15 @@
         "provider": "vlinder",
         "n_points_5min": 576,
         "n_points_hourly": 49,
-        "first_time": "2026-12-30T23:55:00+00:00",
-        "last_time": "2027-01-01T23:50:00+00:00"
+        "first_time": "2026-12-31T06:15:00+00:00",
+        "last_time": "2027-01-02T06:10:00+00:00"
       }
     }
   ],
   "properties": {
     "city": "ghent",
-    "window_start": "2026-12-30T23:52:44Z",
-    "window_end": "2027-01-01T23:52:44Z",
-    "fetched_at": "2027-01-01T23:53:12Z"
+    "window_start": "2026-12-31T06:14:37Z",
+    "window_end": "2027-01-02T06:14:37Z",
+    "fetched_at": "2027-01-02T06:15:02Z"
   }
 }
